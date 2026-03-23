@@ -6,7 +6,7 @@
       <class name="tests.MainTest">
         <methods>
           <include name="basetest"/>
-          <include name="geturl"/>
+          <include name="vacancycheckTest"/>
         </methods>
       </class> <!-- tests.MainTest -->
     </classes>

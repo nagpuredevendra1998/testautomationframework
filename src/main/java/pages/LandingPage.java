@@ -14,7 +14,7 @@ public class LandingPage extends ReusableCode{
 	WebDriver driver;
 	
 	public LandingPage(WebDriver driver) throws IOException {
-		
+		super(driver);
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
 		super.readProperties();
@@ -30,9 +30,13 @@ public class LandingPage extends ReusableCode{
 	@FindBy(xpath="//button[@type='submit']")
 	WebElement loginBtn;
 	
+	
+	
 	public void login() {
 		driver.get(url);
+		waitsforelements(username);
 		username.sendKeys(Uname);
+		waitsforelements(password);
 		password.sendKeys(Pass);
 		loginBtn.click();
 	}
