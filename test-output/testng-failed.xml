@@ -5,6 +5,7 @@
     <classes>
       <class name="tests.MainTest">
         <methods>
+          <include name="LoginTest"/>
           <include name="basetest"/>
           <include name="vacancycheckTest"/>
         </methods>

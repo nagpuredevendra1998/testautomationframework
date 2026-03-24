@@ -36,8 +36,10 @@ public class ReusableCode {
 	
 	public  void waitsforelements(WebElement element) {
 		
-		wait = new WebDriverWait(driver,Duration.ofSeconds(6));
+		wait = new WebDriverWait(driver,Duration.ofSeconds(8));
 		wait.until(ExpectedConditions.visibilityOf(element));
 	}
+	
+	
 
 }
